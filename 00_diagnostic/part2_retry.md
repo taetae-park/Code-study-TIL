@@ -43,4 +43,14 @@ TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'
   2. `double_print(3)` 호출 → 함수 안의 `print`가 `6`을 찍는다.
   3. return이 없으므로 `double_print(3)` 자리는 `None`이 된다.
   4. `None + 1`에서 `TypeError`. 바깥 `print`는 실행되지 못한다.
-- 확인 질문을 냈고, 답을 기다리는 중.
+
+**확인 질문 (2026-12-22)**
+```python
+def hello():
+    print("안녕")
+    return 3
+
+print(hello() + 1)
+```
+- 내 답: `"안녕"` 다음 줄에 `4`
+- 결과: △. 실행 순서와 반환값 계산은 정확함. 출력 모양만 다름: 문자열을 바로 print하면 따옴표 없이 `안녕`으로 찍힌다.
